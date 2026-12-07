@@ -296,6 +296,16 @@ already ranking, then answer the exact query on that page. Baseline for the 4–
       `SALE.enabled = false` and redeploy to remove it from the HTML too. JSON-LD offers and the
       `$12` SEO titles/FAQ keep the regular price. Copy under `sale` in `messages/en.json`,
       translated into all 7 locales (hi/ja/zh hand-fixed)
+- [x] Black Friday promo animation (2026-11-22): composition `BlackFriday` in `demo-video/`
+      (1440×1080, 4:3, 60 fps, 17 s), rendered to `demo-video/out/scribbble-black-friday.mp4` via
+      `pnpm render:sale`. "BLACK FRIDAY" slams in and gets circled, $12 is scribbled out and $7.80
+      written in with a circled "35% OFF", the code BFCMSCRIB on a coupon ticket with a highlighter
+      stroke and "Ends December 5", then a held logo/offer/CTA end card. A pen cursor rides every
+      stroke, and caution-tape bands cross each cut. Tunables in `src/sale/config.ts`, text in
+      `src/sale/copy.ts` (mirrors `SALE`), 120 BPM soundtrack from `scripts/music-sale.ts`
+- [x] Sale removed after Black Friday (2026-12-07): banner, nav tag, struck-through prices, pre-filled coupon
+      and `sale` copy/translations are gone (`components/sale*.tsx` deleted, `SALE` config removed); the
+      site is back to the regular $12 price
 - [x] `pnpm dev` now binds to `0.0.0.0` so the site can be opened from other devices on the LAN
 
 ### Product Hunt launch (2026-10-11)
