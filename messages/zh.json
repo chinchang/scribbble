@@ -31,7 +31,7 @@
     "buyLicense": "购买授权",
     "support": "支持",
     "language": "语言",
-    "copyright": "© 2025 Kushagra Gour。自 2025 年起为全球用户提供 Scribbble 服务。"
+    "copyright": "© {year} Kushagra Gour。自 2025 年起为全球用户提供 Scribbble 服务。"
   },
   "home": {
     "badge": "为 Mac 打造 · 一次性付费",

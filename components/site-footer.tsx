@@ -173,7 +173,7 @@ export default async function SiteFooter({
         )}
 
         <div className="pt-8 border-t border-border text-center">
-          <p className="text-muted-foreground text-lg">{t("copyright")}</p>
+          <p className="text-muted-foreground text-lg">{t("copyright", { year: String(new Date().getFullYear()) })}</p>
         </div>
       </div>
     </footer>

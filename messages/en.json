@@ -31,7 +31,7 @@
     "buyLicense": "Buy License",
     "support": "Support",
     "language": "Language",
-    "copyright": "© 2025 Kushagra Gour. Scribbbling worldwide since 2025."
+    "copyright": "© {year} Kushagra Gour. Scribbbling worldwide since 2025."
   },
   "home": {
     "badge": "Built for Mac · One-time payment",

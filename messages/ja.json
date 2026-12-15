@@ -31,7 +31,7 @@
     "buyLicense": "ライセンスを購入",
     "support": "サポート",
     "language": "言語",
-    "copyright": "© 2025 Kushagra Gour. 2025年より世界中でScribbbling。"
+    "copyright": "© {year} Kushagra Gour. 2025年より世界中でScribbbling。"
   },
   "home": {
     "badge": "Mac向け · 一度の支払いで永続利用",
